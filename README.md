@@ -15,7 +15,6 @@ Robot quadrupède autonome conçu pour naviguer un parcours prédéfini, dépose
 - [Flasher le code](#flasher-le-code)
 - [Valeurs à ajuster](#valeurs-à-ajuster)
 - [Procédure du parcours](#procédure-du-parcours)
-- [Structure du repo](#structure-du-repo)
 
 ---
 
@@ -314,28 +313,6 @@ float CM_PER_SEC = 11.03;  // Vitesse en cm/s
 | 15 | Avancer | 644.4 mm |
 | 16 | Tourner à gauche | 450° |
 | FIN | LEDs éteintes | — |
-
----
-
-## Structure du repo
-RP3-RobotDog/
-├── README.md
-├── robot_dog/
-│   └── robot_dog.ino          ← Code principal compétition
-├── tests/
-│   ├── test_motors/
-│   │   └── test_motors.ino    ← Test moteurs + calibration vitesse
-│   ├── test_imu/
-│   │   └── test_imu.ino       ← Test lecture gyroscope
-│   ├── test_servos/
-│   │   └── test_servos.ino    ← Test servos cou et queue
-│   ├── test_leds/
-│   │   └── test_leds.ino      ← Test anneau NeoPixel
-│   └── test_encoders/
-│       └── test_encoders.ino  ← Test encodeurs Hall effect
-└── calibration/
-└── imu_calibration/
-└── imu_calibration.ino ← Calibration offsets MPU6050
 
 ---
 
