@@ -1,4 +1,4 @@
-# 🐕  Robot Dog Autonome | MEC2105
+# 🐕  CaniStim EduBot | CSEB-2105A
 
 Robot quadrupède autonome conçu pour naviguer un parcours prédéfini, déposer un jouet, clignoter des LEDs et agiter la queue. Projet intégrateur MEC2105.
 
